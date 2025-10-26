@@ -1,0 +1,29 @@
+{
+  "name": "algohire-webhook-event-relay-system",
+  "version": "1.0.0",
+  "description": "A robust webhook event relay system for delivering events to third-party applications",
+  "type": "module",
+  "scripts": {
+    "setup": "node setup.js",
+    "init-db": "node backend/scripts/init-db.js",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install --legacy-peer-deps",
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\""
+  },
+  "keywords": [
+    "webhook",
+    "event",
+    "relay",
+    "nodejs",
+    "react"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^8.2.2",
+    "dotenv": "^17.2.3",
+    "ioredis": "^5.3.2",
+    "sequelize": "^6.32.1"
+  }
+}
